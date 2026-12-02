@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://publicrecords570.github.io/sitemap.xml
+Sitemap: https://publicrecords570.github.io/kellidesantis/sitemap.xml
