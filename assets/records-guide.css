@@ -35,11 +35,20 @@ a { color: var(--accent); }
   gap: 24px;
 }
 .brand {
-  color: white;
-  text-decoration: none;
-  font-size: 1.1rem;
-  font-weight: 750;
-  letter-spacing: .01em;
+  display: block;
+  width: min(274px, 100%);
+  aspect-ratio: 548 / 76;
+  flex: none;
+  overflow: hidden;
+  white-space: nowrap;
+  text-indent: 100%;
+  background: url("/assets/public-records-570.svg") left center / contain no-repeat;
+}
+@media (max-width: 620px) {
+  .brand { width: min(230px, 100%); }
+}
+@media (forced-colors: active) {
+  .brand { text-indent: 0; background: none; }
 }
 .header-note { color: #cbd9e5; font-size: .9rem; }
 .hero {
