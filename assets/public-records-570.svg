@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 548 76" width="548" height="76" role="img" aria-labelledby="title">
+  <title id="title">Public Records 570</title>
+  <path fill="#7dccfa" fill-rule="evenodd" d="M16 1h50l-3 12h18L66 75H16L1 13h18ZM20 27v6h42v-6ZM20 39v6h42v-6ZM20 51v6h42v-6Z"/>
+  <g font-family="Inter, system-ui, Arial, sans-serif" font-weight="800" font-size="48" letter-spacing="-1.3">
+    <text x="96" y="53" fill="#fff" textLength="346" lengthAdjust="spacingAndGlyphs">Public Records</text>
+    <text x="452" y="53" fill="#7dccfa" textLength="90" lengthAdjust="spacingAndGlyphs">570</text>
+  </g>
+</svg>
